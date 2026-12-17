@@ -1344,7 +1344,10 @@ var startParticles = (function(){
   }
   editBtn.addEventListener('click', function(){ if(frozen || bloqueado) return; gracias.style.display = 'none'; bandeja.style.display = ''; setFeed(null); });
 
-  function cierra(){ bloqueado = true; sendBtn.disabled = true; setBtn('btn_cerrado'); editBtn.style.display = 'none'; render(); setFeed('cerrado', ROJO); }
+  /* Invitaciones cerradas: conservan la fecha límite original (15 dic 2026); solo las abiertas ven la nueva */
+  function fechaOriginal(){ I18N.es.limite = 'Fecha límite · 15 dic 2026'; I18N.en.limite = 'Reply by · Dec 15, 2026';
+    document.querySelectorAll('[data-i18n="limite"]').forEach(function(el){ el.textContent = I18N[LANG === 'en' ? 'en' : 'es'].limite; }); }
+  function cierra(){ fechaOriginal(); bloqueado = true; sendBtn.disabled = true; setBtn('btn_cerrado'); editBtn.style.display = 'none'; render(); setFeed('cerrado', ROJO); }
   function applyFreeze(){ if(!frozen) return; sendBtn.disabled = true; editBtn.disabled = true; setBtn('btn_limite'); render(); setFeed('limite', ROJO); }
 
   /* Cambio de idioma: re-pintar textos dinámicos */
