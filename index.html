@@ -827,7 +827,7 @@ footer{
           </div>
           <p id="rsvp-feedback" role="status"></p>
         </div>
-        <div class="rsvp-deadline"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm.5 5v5.25l4.5 2.67-.75 1.23L11 13V7h1.5z"/></svg><span data-i18n="limite">Fecha límite · 15 dic 2026</span></div>
+        <div class="rsvp-deadline"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10S17.5 2 12 2zm.5 5v5.25l4.5 2.67-.75 1.23L11 13V7h1.5z"/></svg><span data-i18n="limite">Fecha límite · 15 ene 2027</span></div>
       </div>
     </div>
   </section>
@@ -876,7 +876,7 @@ var I18N = {
     album_t:'Photo album', album_txt:'Help us keep every moment: upload here the photos you take during the event.', album_btn:'Upload my photos', album_aviso:'The photo album opens on the day of the event. Come back here and upload all your photos from the night ✨',
     confirma:'Kindly Reply', rsvp_eyebrow:'RSVP', pases_lbl:'Seats',
     rsvp_txt:'Your presence will make this day even more special. Please confirm your attendance and join us in celebrating the beginning of our new story.',
-    gracias:'Thank you so much!', limite:'Reply by · Dec 15, 2026',
+    gracias:'Thank you so much!', limite:'Reply by · Jan 15, 2027',
     enviar:'Send RSVP', modificar:'Change my reply',
     foot:'We hope you will always be part of our lives', credito:'Invitation designed by'
   }
@@ -1239,7 +1239,7 @@ var startParticles = (function(){
 (function(){
   var PANEL_API = 'https://panel-invitados.vercel.app/api/confirmar';
   var RSVP_URL  = 'https://boda-omar-y-cari.vercel.app';
-  var DEADLINE  = new Date(2026, 11, 15, 23, 59, 59, 999); // 15 de diciembre de 2026
+  var DEADLINE  = new Date(2027, 0, 15, 23, 59, 59, 999); // 15 de enero de 2027
   var frozen    = Date.now() > DEADLINE.getTime();
   var ROJO      = '#8a3b2b';
 
